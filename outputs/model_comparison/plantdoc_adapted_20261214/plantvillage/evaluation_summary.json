@@ -1,0 +1,35 @@
+{
+  "dataset": "PlantVillage",
+  "evaluation_split": "test",
+  "total_images": 5431,
+  "number_of_classes": 38,
+  "checkpoint": "models/best_mobilenetv2_plantdoc_adapted.pth",
+  "device": "cuda",
+  "split_reconstruction": "Replayed the exact notebook split code (seed 42, stratified 80/10/10, sorted class folders and original unsorted per-folder iterdir order).",
+  "validation_fingerprint": {
+    "correct": 5297,
+    "total": 5430,
+    "replayed_accuracy_percent": 97.55064456721915,
+    "checkpoint_saved_validation_accuracy_percent": 42.21311475409836,
+    "checkpoint_validation_accuracy_comparable": false,
+    "saved_baseline_manifest": "outputs/plantvillage_evaluation/baseline_reconstructed_20261214_133915/split_manifest.csv",
+    "exact_manifest_match": true
+  },
+  "metric_definitions": {
+    "macro": "Unweighted mean across all 38 output classes.",
+    "weighted": "Mean across all 38 output classes weighted by true support.",
+    "per_class": "Precision, recall, F1, and support for each of the 38 outputs.",
+    "confusion_matrix": "38x38; rows are actual labels and columns predictions.",
+    "zero_division": 0
+  },
+  "split_manifest": "split_manifest.csv",
+  "metrics": {
+    "accuracy": 0.9707236236420549,
+    "macro_precision": 0.9473733342178782,
+    "macro_recall": 0.9685105312481876,
+    "macro_f1": 0.9551466687590365,
+    "weighted_precision": 0.9733562164357453,
+    "weighted_recall": 0.9707236236420549,
+    "weighted_f1": 0.9711943030502898
+  }
+}

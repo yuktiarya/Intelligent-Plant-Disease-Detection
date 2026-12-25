@@ -1,0 +1,44 @@
+{
+  "checkpoint": "models/best_mobilenetv2_plantdoc_adapted.pth",
+  "starting_checkpoint": "models/best_mobilenetv2.pth",
+  "plantvillage_manifest": "outputs/plantvillage_evaluation/baseline_reconstructed_20261214_133915/split_manifest.csv",
+  "plantdoc_train_images_after_duplicate_removal": 1218,
+  "plantdoc_training_images": 974,
+  "plantdoc_validation_images": 244,
+  "excluded_plantdoc_training_images": 12,
+  "sampled_images_per_epoch": 8000,
+  "batch_size": 8,
+  "epochs_completed": 5,
+  "best_epoch": 5,
+  "best_plantdoc_validation_macro_f1": 0.4236295347732456,
+  "initial_plantdoc_validation_metrics": {
+    "accuracy": 0.20491803278688525,
+    "precision": 0.2922008547008547,
+    "recall": 0.22128286482056933,
+    "f1": 0.19521234976136106
+  },
+  "initial_plantvillage_validation_metrics": {
+    "accuracy": 0.9813996316758747,
+    "precision": 0.9816465489743889,
+    "recall": 0.9813996316758747,
+    "f1": 0.9811742260151296
+  },
+  "plantdoc_validation_labels": [
+    "Apple___Apple_scab",
+    "Apple___Cedar_apple_rust",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Grape___Black_rot",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Squash___Powdery_mildew",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus"
+  ],
+  "selection_metric": "Macro F1 over the 14 primary classes on a stratified validation split from PlantDoc train only.",
+  "plantdoc_test_used_for_training_or_model_selection": false
+}

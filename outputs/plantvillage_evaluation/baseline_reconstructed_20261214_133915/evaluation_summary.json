@@ -1,0 +1,33 @@
+{
+  "dataset": "PlantVillage",
+  "evaluation_split": "test",
+  "total_images": 5431,
+  "number_of_classes": 38,
+  "checkpoint": "models/best_mobilenetv2.pth",
+  "device": "cuda",
+  "split_reconstruction": "Replayed the exact notebook split code (seed 42, stratified 80/10/10, sorted class folders and original unsorted per-folder iterdir order).",
+  "validation_fingerprint": {
+    "correct": 5329,
+    "total": 5430,
+    "replayed_accuracy_percent": 98.13996316758747,
+    "checkpoint_accuracy_percent": 98.13996316758747,
+    "exact_match": true
+  },
+  "metric_definitions": {
+    "macro": "Unweighted mean across all 38 output classes.",
+    "weighted": "Mean across all 38 output classes weighted by true support.",
+    "per_class": "Precision, recall, F1, and support for each of the 38 outputs.",
+    "confusion_matrix": "38x38; rows are actual labels and columns predictions.",
+    "zero_division": 0
+  },
+  "split_manifest": "split_manifest.csv",
+  "metrics": {
+    "accuracy": 0.9782728779230344,
+    "macro_precision": 0.9733694838473049,
+    "macro_recall": 0.9653773663875221,
+    "macro_f1": 0.9684614733304229,
+    "weighted_precision": 0.9787311131646141,
+    "weighted_recall": 0.9782728779230344,
+    "weighted_f1": 0.9780781098313333
+  }
+}

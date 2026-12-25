@@ -1,0 +1,9 @@
+# Dependencies required by the FastAPI backend.
+
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pillow
+numpy
+opencv-python-headless

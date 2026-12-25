@@ -1,0 +1,3 @@
+test_path,training_path,dhash_hamming_distance,visual_review,decision
+data/raw/plant_doc/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,data/raw/plant_doc/train/Tomato leaf late blight/tomato-late-blight-foliar-lesions_Scot-Nelson_CC-BY-SA-2.0.jpg,1,Same photo and scene with a different crop/scale; the plant/disease class labels conflict,Exclude the training copy from adaptation
+data/raw/plant_doc/test/Strawberry leaf/strawberry-leaves-isolated-white-34722259.jpg,data/raw/plant_doc/train/Strawberry leaf/strawberry-leaves-15674632.jpg,4,Different leaf arrangement and fruit composition; similar dHash is a false positive,No duplicate action
