@@ -28,7 +28,7 @@ st.set_page_config(
 # 3. Define backend API URLs and endpoints.
 # ============================================================
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://intelligent-plant-disease-detection-2.onrender.com"
 
 PREDICT_ENDPOINT = f"{API_URL}/api/predict"
 HISTORY_ENDPOINT = f"{API_URL}/api/history"
